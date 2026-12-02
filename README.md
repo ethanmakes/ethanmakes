@@ -13,4 +13,4 @@
 ## 找到我
 
 - 博客：[ethanmakes.github.io/ethan-blog](https://ethanmakes.github.io/ethan-blog/)
-- B 站：物与志 —— 分享折腾的过程和结果，不讲干货
+- B 站：物与志
