@@ -13,4 +13,3 @@
 ## 找到我
 
 - 博客：[ethanmakes.github.io/ethan-blog](https://ethanmakes.github.io/ethan-blog/)
-- B 站：物与志
