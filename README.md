@@ -1,4 +1,3 @@
-![Ethan](banner.svg)
 
 # Ethan
 
